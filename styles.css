@@ -4,9 +4,12 @@
 ========================================= */
 
 
+
+
 /* =========================================
    ROOT COLORS AND GENERAL STYLES
 ========================================= */
+
 
 :root {
     --deep-blue: #073d4a;
@@ -22,14 +25,20 @@
 }
 
 
-* {
+
+
+{
     box-sizing: border-box;
 }
+
+
 
 
 html {
     scroll-behavior: smooth;
 }
+
+
 
 
 body {
@@ -41,6 +50,8 @@ body {
 }
 
 
+
+
 h1,
 h2,
 h3,
@@ -50,9 +61,12 @@ h5 {
 }
 
 
+
+
 /* =========================================
    NAVIGATION BAR
 ========================================= */
+
 
 .custom-navbar {
     background-color: rgba(255, 255, 255, 0.97);
@@ -60,6 +74,8 @@ h5 {
     border-bottom: 1px solid rgba(7, 61, 74, 0.08);
     backdrop-filter: blur(12px);
 }
+
+
 
 
 .school-brand {
@@ -70,12 +86,16 @@ h5 {
 }
 
 
+
+
 .brand-ob {
     font-family: "Playfair Display", serif;
     font-size: 1.7rem;
     font-weight: 800;
     color: var(--orange);
 }
+
+
 
 
 .brand-name {
@@ -86,9 +106,13 @@ h5 {
 }
 
 
+
+
 .navbar-nav {
     gap: 2px;
 }
+
+
 
 
 .nav-link {
@@ -102,10 +126,14 @@ h5 {
 }
 
 
+
+
 .nav-link:hover,
 .nav-link.active {
     color: var(--orange) !important;
 }
+
+
 
 
 .nav-link.active::after {
@@ -120,9 +148,12 @@ h5 {
 }
 
 
+
+
 /* =========================================
    DECORATIVE CIRCLES
 ========================================= */
+
 
 .circle {
     position: absolute;
@@ -131,9 +162,12 @@ h5 {
 }
 
 
+
+
 /* =========================================
    HERO SECTION
 ========================================= */
+
 
 .hero-section {
     position: relative;
@@ -146,6 +180,8 @@ h5 {
 }
 
 
+
+
 .hero-video {
     position: absolute;
     width: 100%;
@@ -153,6 +189,8 @@ h5 {
     inset: 0;
     object-fit: cover;
 }
+
+
 
 
 .hero-overlay {
@@ -168,6 +206,8 @@ h5 {
 }
 
 
+
+
 .hero-content {
     position: relative;
     z-index: 3;
@@ -176,7 +216,10 @@ h5 {
 }
 
 
+
+
 /* Hero circles */
+
 
 .hero-orange-circle {
     width: 300px;
@@ -189,6 +232,8 @@ h5 {
 }
 
 
+
+
 .hero-blue-circle {
     width: 500px;
     height: 500px;
@@ -197,6 +242,8 @@ h5 {
     bottom: -220px;
     z-index: 2;
 }
+
+
 
 
 .hero-small-circle {
@@ -209,7 +256,10 @@ h5 {
 }
 
 
+
+
 /* Hero content */
+
 
 .admissions-tag {
     display: inline-flex;
@@ -227,12 +277,16 @@ h5 {
 }
 
 
+
+
 .tag-dot {
     width: 9px;
     height: 9px;
     background-color: var(--orange);
     border-radius: 50%;
 }
+
+
 
 
 .hero-content h1 {
@@ -244,9 +298,13 @@ h5 {
 }
 
 
+
+
 .hero-content h1 span {
     color: var(--light-orange);
 }
+
+
 
 
 .hero-text {
@@ -255,6 +313,8 @@ h5 {
     line-height: 1.9;
     color: rgba(255, 255, 255, 0.9);
 }
+
+
 
 
 .hero-button {
@@ -274,11 +334,15 @@ h5 {
 }
 
 
+
+
 .hero-button:hover {
     background-color: white;
     color: var(--deep-blue);
     transform: translateY(-4px);
 }
+
+
 
 
 .hero-side-text {
@@ -293,9 +357,12 @@ h5 {
 }
 
 
+
+
 /* =========================================
    WELCOME SECTION
 ========================================= */
+
 
 .welcome-section {
     position: relative;
@@ -303,6 +370,8 @@ h5 {
     overflow: hidden;
     background-color: var(--cream);
 }
+
+
 
 
 .welcome-orange {
@@ -315,6 +384,8 @@ h5 {
 }
 
 
+
+
 .welcome-blue {
     width: 100px;
     height: 100px;
@@ -324,6 +395,8 @@ h5 {
 }
 
 
+
+
 .section-label {
     color: var(--orange);
     font-size: 0.72rem;
@@ -331,6 +404,8 @@ h5 {
     letter-spacing: 0.16em;
     margin-bottom: 17px;
 }
+
+
 
 
 .welcome-section h2,
@@ -343,15 +418,21 @@ h5 {
 }
 
 
+
+
 .welcome-section h2 {
     color: var(--deep-blue);
 }
+
+
 
 
 .welcome-section h2 span,
 .form-introduction h2 span {
     color: var(--orange);
 }
+
+
 
 
 .welcome-text {
@@ -363,11 +444,15 @@ h5 {
 }
 
 
+
+
 .welcome-design {
     display: flex;
     justify-content: center;
     padding: 40px 0;
 }
+
+
 
 
 .design-card {
@@ -382,6 +467,8 @@ h5 {
 }
 
 
+
+
 .design-number {
     display: block;
     color: var(--light-orange);
@@ -392,10 +479,14 @@ h5 {
 }
 
 
+
+
 .design-card h3 {
     font-size: 2.1rem;
     margin-bottom: 18px;
 }
+
+
 
 
 .design-card p {
@@ -405,9 +496,12 @@ h5 {
 }
 
 
+
+
 /* =========================================
    STEPS SECTION
 ========================================= */
+
 
 .steps-section {
     position: relative;
@@ -418,6 +512,8 @@ h5 {
 }
 
 
+
+
 .steps-heading {
     position: relative;
     z-index: 2;
@@ -425,14 +521,20 @@ h5 {
 }
 
 
+
+
 .light-label {
     color: var(--light-orange);
 }
 
 
+
+
 .steps-section h2 span {
     color: var(--light-orange);
 }
+
+
 
 
 .steps-large-circle {
@@ -444,6 +546,8 @@ h5 {
 }
 
 
+
+
 .steps-small-circle {
     width: 90px;
     height: 90px;
@@ -451,6 +555,8 @@ h5 {
     left: 8%;
     bottom: -35px;
 }
+
+
 
 
 .step-card {
@@ -465,16 +571,22 @@ h5 {
 }
 
 
+
+
 .step-card:hover {
     transform: translateY(-8px);
     background-color: rgba(255, 255, 255, 0.08);
 }
 
 
+
+
 .featured-step {
     background-color: var(--orange);
     border-color: var(--orange);
 }
+
+
 
 
 .step-number {
@@ -485,9 +597,13 @@ h5 {
 }
 
 
+
+
 .featured-step .step-number {
     color: rgba(255, 255, 255, 0.75);
 }
+
+
 
 
 .step-card i {
@@ -498,15 +614,21 @@ h5 {
 }
 
 
+
+
 .featured-step i {
     color: white;
 }
+
+
 
 
 .step-card h3 {
     font-size: 1.7rem;
     margin-bottom: 15px;
 }
+
+
 
 
 .step-card p {
@@ -516,14 +638,19 @@ h5 {
 }
 
 
+
+
 .featured-step p {
     color: rgba(255, 255, 255, 0.82);
 }
 
 
+
+
 /* =========================================
    FORM SECTION
 ========================================= */
+
 
 .form-section {
     position: relative;
@@ -531,6 +658,8 @@ h5 {
     overflow: hidden;
     background-color: #eef6f7;
 }
+
+
 
 
 .form-orange-circle {
@@ -543,6 +672,8 @@ h5 {
 }
 
 
+
+
 .form-blue-circle {
     width: 130px;
     height: 130px;
@@ -550,6 +681,8 @@ h5 {
     left: -45px;
     bottom: 180px;
 }
+
+
 
 
 .form-introduction {
@@ -560,10 +693,14 @@ h5 {
 }
 
 
+
+
 .form-introduction > p:last-child {
     color: var(--light-text);
     line-height: 1.8;
 }
+
+
 
 
 .form-container {
@@ -578,7 +715,10 @@ h5 {
 }
 
 
+
+
 /* Form Categories */
+
 
 .form-category {
     display: flex;
@@ -586,6 +726,8 @@ h5 {
     gap: 18px;
     margin-bottom: 30px;
 }
+
+
 
 
 .category-number {
@@ -602,11 +744,15 @@ h5 {
 }
 
 
+
+
 .form-category h3 {
     color: var(--deep-blue);
     font-size: 1.7rem;
     margin: 0 0 4px;
 }
+
+
 
 
 .form-category p {
@@ -616,7 +762,10 @@ h5 {
 }
 
 
+
+
 /* Form Fields */
+
 
 .form-label {
     color: var(--text);
@@ -624,6 +773,8 @@ h5 {
     font-weight: 700;
     margin-bottom: 9px;
 }
+
+
 
 
 .form-control,
@@ -636,9 +787,13 @@ h5 {
 }
 
 
+
+
 textarea.form-control {
     min-height: auto;
 }
+
+
 
 
 .form-control:focus,
@@ -648,10 +803,14 @@ textarea.form-control {
 }
 
 
+
+
 .optional {
     color: var(--light-text);
     font-weight: 400;
 }
+
+
 
 
 .form-divider {
@@ -661,12 +820,17 @@ textarea.form-control {
 }
 
 
+
+
 /* Submit Area */
+
 
 .submit-area {
     margin-top: 50px;
     text-align: center;
 }
+
+
 
 
 .submit-area p {
@@ -676,10 +840,14 @@ textarea.form-control {
 }
 
 
+
+
 .submit-area p i {
     color: var(--orange);
     margin-right: 6px;
 }
+
+
 
 
 .submit-button {
@@ -696,9 +864,13 @@ textarea.form-control {
 }
 
 
+
+
 .submit-button i {
     margin-left: 10px;
 }
+
+
 
 
 .submit-button:hover {
@@ -708,15 +880,20 @@ textarea.form-control {
 }
 
 
+
+
 /* =========================================
    THANK YOU MESSAGE
 ========================================= */
+
 
 .thank-you-message {
     display: none;
     text-align: center;
     padding: 60px 30px;
 }
+
+
 
 
 .thank-you-circle {
@@ -734,6 +911,8 @@ textarea.form-control {
 }
 
 
+
+
 .thank-you-message h2 {
     color: var(--deep-blue);
     font-size: clamp(2.4rem, 5vw, 4rem);
@@ -742,12 +921,16 @@ textarea.form-control {
 }
 
 
+
+
 .thank-you-message > p:not(.section-label) {
     max-width: 620px;
     margin: auto;
     color: var(--light-text);
     line-height: 1.9;
 }
+
+
 
 
 .new-application-button {
@@ -764,15 +947,20 @@ textarea.form-control {
 }
 
 
+
+
 .new-application-button:hover {
     background-color: var(--orange);
     transform: translateY(-3px);
 }
 
 
+
+
 /* =========================================
    CALL TO ACTION
 ========================================= */
+
 
 .cta-section {
     position: relative;
@@ -783,15 +971,21 @@ textarea.form-control {
 }
 
 
+
+
 .cta-section h2 span {
     color: var(--light-orange);
 }
+
+
 
 
 .cta-section p:not(.section-label) {
     margin: 25px auto 35px;
     color: rgba(255, 255, 255, 0.7);
 }
+
+
 
 
 .cta-button {
@@ -808,11 +1002,15 @@ textarea.form-control {
 }
 
 
+
+
 .cta-button:hover {
     background-color: white;
     color: var(--deep-blue);
     transform: translateY(-4px);
 }
+
+
 
 
 .cta-orange {
@@ -825,6 +1023,8 @@ textarea.form-control {
 }
 
 
+
+
 .cta-blue {
     width: 100px;
     height: 100px;
@@ -834,9 +1034,12 @@ textarea.form-control {
 }
 
 
+
+
 /* =========================================
    FOOTER
 ========================================= */
+
 
 .footer {
     padding: 75px 0 25px;
@@ -845,16 +1048,22 @@ textarea.form-control {
 }
 
 
+
+
 .footer h3 {
     font-size: 2rem;
     margin-bottom: 18px;
 }
 
 
+
+
 .footer > .container p {
     color: rgba(255, 255, 255, 0.58);
     line-height: 1.8;
 }
+
+
 
 
 .footer h5 {
@@ -867,6 +1076,8 @@ textarea.form-control {
 }
 
 
+
+
 .footer ul {
     list-style: none;
     padding: 0;
@@ -874,9 +1085,13 @@ textarea.form-control {
 }
 
 
+
+
 .footer li {
     margin-bottom: 11px;
 }
+
+
 
 
 .footer a {
@@ -887,9 +1102,13 @@ textarea.form-control {
 }
 
 
+
+
 .footer a:hover {
     color: var(--light-orange);
 }
+
+
 
 
 .footer-bottom {
@@ -902,17 +1121,23 @@ textarea.form-control {
 }
 
 
+
+
 .footer-bottom p {
     margin: 0;
     font-size: 0.78rem;
 }
 
 
+
+
 /* =========================================
    RESPONSIVE DESIGN
 ========================================= */
 
+
 @media (max-width: 991px) {
+
 
     .navbar-collapse {
         margin-top: 15px;
@@ -923,9 +1148,13 @@ textarea.form-control {
     }
 
 
+
+
     .navbar-nav {
         align-items: flex-start;
     }
+
+
 
 
     .nav-link.active::after {
@@ -933,9 +1162,13 @@ textarea.form-control {
     }
 
 
+
+
     .hero-section {
         min-height: 700px;
     }
+
+
 
 
     .hero-overlay {
@@ -943,9 +1176,13 @@ textarea.form-control {
     }
 
 
+
+
     .hero-side-text {
         display: none;
     }
+
+
 
 
     .welcome-section,
@@ -956,18 +1193,26 @@ textarea.form-control {
     }
 
 
+
+
     .form-container {
         padding: 45px;
     }
 
+
 }
+
+
 
 
 @media (max-width: 767px) {
 
+
     .custom-navbar {
         padding: 12px 0;
     }
+
+
 
 
     .hero-section {
@@ -975,15 +1220,21 @@ textarea.form-control {
     }
 
 
+
+
     .hero-content h1 {
         font-size: 4rem;
     }
+
+
 
 
     .hero-text {
         font-size: 1rem;
         line-height: 1.8;
     }
+
+
 
 
     .hero-orange-circle {
@@ -994,6 +1245,8 @@ textarea.form-control {
     }
 
 
+
+
     .hero-small-circle {
         width: 35px;
         height: 35px;
@@ -1002,9 +1255,13 @@ textarea.form-control {
     }
 
 
+
+
     .design-card {
         box-shadow: 14px 14px 0 var(--light-blue);
     }
+
+
 
 
     .form-container {
@@ -1013,28 +1270,40 @@ textarea.form-control {
     }
 
 
+
+
     .form-divider {
         margin: 40px 0;
     }
+
+
 
 
     .footer-bottom {
         flex-direction: column;
     }
 
+
 }
 
 
+
+
 @media (max-width: 430px) {
+
 
     .brand-name {
         font-size: 0.6rem;
     }
 
 
+
+
     .brand-ob {
         font-size: 1.4rem;
     }
+
+
 
 
     .admissions-tag {
@@ -1043,15 +1312,21 @@ textarea.form-control {
     }
 
 
+
+
     .hero-content h1 {
         font-size: 3.3rem;
     }
+
+
 
 
     .hero-button {
         width: 100%;
         justify-content: center;
     }
+
+
 
 
     .welcome-section h2,
@@ -1062,13 +1337,18 @@ textarea.form-control {
     }
 
 
+
+
     .form-category h3 {
         font-size: 1.4rem;
     }
 
 
+
+
     .thank-you-message {
         padding: 35px 10px;
     }
+
 
 }
